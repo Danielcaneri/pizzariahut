@@ -1,0 +1,10 @@
+Pizza Hut - site estatico (HTML, CSS e JS)
+
+GitHub + Vercel: envie todos estes arquivos para a RAIZ do repositorio (sem subpasta). No Vercel, importe o repositorio:
+Framework Preset = Other, sem Build Command e sem Output Directory.
+
+Antes de publicar, abra o index.html e, no final, na variavel WA, coloque o WhatsApp (somente digitos, com DDI e DDD).
+Preencher: historia (Sobre), endereco, horarios, redes e mapa (Contato), precos e disponibilidade (array ITEMS).
+
+vercel.json aplica headers reais de seguranca (CSP, HSTS, nosniff, X-Frame-Options/frame-ancestors, Referrer-Policy, Permissions-Policy).
+Os bloqueios de F12/Ctrl+U no JS sao apenas dissuasao. Rate limiting, autenticacao e validacao de precos exigem backend.
